@@ -9,25 +9,39 @@ export const AboutMe = () => {
       <AboutMeSection className="about-me-description">
         <h1>Sobre mim</h1>
         <span className="description">
-          Meu nome é <strong>Victor</strong>, tenho 21 anos, adoro broa de
-          erva-doce e sou formado em{' '}
-          <em>Análise e Desenvolvimento de Sistemas</em>. Desde novo sempre fui
-          apaixonado por tecnologia, sempre quis fazer algo da vida que fosse
-          relacionado a área de T.I.. Comecei realmente a aprofundar meus
-          conhecimentos na <em>área de programação</em> após o término do ensino
-          médio, com o começo da graduação devido a uma bolsa integral obtida
-          através do Enem. Hoje estou focando nas tecnologias aplicadas ao{' '}
-          <strong>
-            desenvolvimento <em>web</em>
-          </strong>
-          , estudei desde conceitos de <strong>front-end</strong> como{' '}
-          <em>HTML</em>, <em>CSS</em>, <em>Javascript</em> e <em>React</em>{' '}
-          quanto conceitos <strong>back-end</strong> como{' '}
-          <em>lógica de programação</em>, <em>estrutura de dados</em>,{' '}
-          <em>modelagem de dados</em>, <em>POO</em>, <em>Php</em>,{' '}
-          <em>NodeJS</em> e outros. Criei esse site com objetivo principal de
-          começar a criar projetos pessoais e expô-los na aba projetos. Fique à
-          vontade :)
+          <p>
+  Olá! Meu nome é <strong>Victor Maldinês</strong> e sou desenvolvedor com foco em{' '}
+  <strong>Back-end Java</strong>.
+</p>
+
+<p>
+  Minha trajetória em tecnologia ganhou força logo após o ensino médio,
+  quando me formei em <strong>Análise e Desenvolvimento de Sistemas</strong>.
+  Hoje, sigo aprofundando minha base teórica e de engenharia cursando o bacharelado em {' '}
+  <strong>Ciência da Computação</strong>.
+</p>
+
+<p>
+  Atualmente, concentro meus estudos e projetos no ecossistema <strong>Java e Spring</strong>,
+  desenvolvendo APIs REST com <strong>Spring Boot, Spring Security, JPA/Hibernate</strong>,
+  versionamento de bancos relacionais com <strong>SQL e Flyway</strong>, conteinerização com
+  <strong>Docker</strong> e deploy em nuvem. Também tenho vivência prática em front-end
+  (<strong>Angular e TypeScript</strong>) e no uso de ferramentas de {' '}
+  <strong>Inteligência Artificial</strong> para acelerar entregas mantendo qualidade de código
+  e foco nas regras de negócio.
+</p>
+
+<p>
+  Além do código, valorizo muito a colaboração: já atuei na liderança técnica de projetos
+  multidisciplinares integrando Web, Mobile e Banco de Dados, e trago anos de experiência
+  profissional lidando diretamente com clientes, processos e trabalho em equipe, além de
+  inglês avançado para atuar com documentações e ambientes globais.
+</p>
+
+<p>
+  Criei este portfólio para reunir meus projetos práticos e compartilhar minha evolução técnica.
+  Fique à vontade para explorar a aba de projetos e entrar em contato!
+</p>
         </span>
       </AboutMeSection>
       <AboutMeSection className="about-me-social-links">

@@ -45,6 +45,7 @@ export const Project = styled.section`
   }
 
   span.project-description {
+    font-size: .9rem;
     padding: 15px 25px;
   }
 

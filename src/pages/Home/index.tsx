@@ -14,16 +14,13 @@ export const Home = () => {
       </HomeSection>
       <HomeSection className="home-description">
         <span className="emphasis">
-          Um eterno estudante apaixonado por tecnologia!
+          Desenvolvedor Back-end Java focado em soluções sólidas e escaláveis.
         </span>
         <span className="description">
-          Esse site tem por objetivo{' '}
-          <em>
-            falar um pouquinho sobre mim e expor alguns projetos atualmente
-            baseados em estudos
-          </em>
-          . Serão projetos adicionados periodicamente. Este próprio site terá
-          suas melhorias futuras, sendo refatorado com alguma frequência.
+          Bem-vindo ao meu portfólio! Aqui você conhece um pouco da minha trajetória e explora os
+          projetos que venho desenvolvendo e colocando em produção com <strong>Java, Spring Boot,
+          APIs REST, SQL e Docker</strong>. Este espaço está em evolução constante, acompanhando
+          novos desafios, aprendizados e melhorias contínuas.
         </span>
       </HomeSection>
     </HomeContainer>
